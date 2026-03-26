@@ -2,6 +2,6 @@
 
 int main()
 {
-  std::cout << "Hi guys!" << "\n";
+  std::cout << "Hi Hudson!" << "\n";
   return 0;
 }
